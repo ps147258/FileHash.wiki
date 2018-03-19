@@ -36,20 +36,20 @@ Although used in the source code:
 
 So, that's it.
 
->>Main thread to start hash calculation // Message process
->>>>...
->>>>Sub thread to start // Here is multi-thread of hash calculation.
->>>>While if not set terminated do
->>>>{
->>>>>>Read file data
->>>>>>Call hash calculate thread and execution at the same time.
->>>>>>[
->>>>>>>>Hash thread CRC // Here is multi-thread of hash calculation.
->>>>>>>>Hash thread MD5 // Here is multi-thread of hash calculation.
->>>>>>>>...
->>>>>>]
->>>>>>Wait all hash multi process to end 
->>>>}
->>>>Sub thread to end
->>>>...
->>Main thread to end hash calculation // Message process
+Main thread to start hash calculation // Message process
+.. // ...
+.. Sub thread to start // Here is multi-thread of hash calculation.
+.. While if not set terminated do
+.. {
+.... Read file data
+.... Call hash calculate thread and execution at the same time.
+.... [
+...... Hash thread CRC // Here is multi-thread of hash calculation.
+...... Hash thread MD5 // Here is multi-thread of hash calculation.
+...... // ...
+.... ]
+.... Wait all hash multi process to end 
+.. }
+.. Sub thread to end
+.. // ...
+Main thread to end hash calculation // Message process
