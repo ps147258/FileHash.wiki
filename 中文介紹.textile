@@ -12,7 +12,7 @@ FileHash 編譯後的 .exe 載點：
 64位元版本： "https://1drv.ms/u/s!AEUDZpCYF5CHhhE":https://1drv.ms/u/s!AEUDZpCYF5CHhhE
 
 使用的 JVCL 元件為 JvFilenameEdit、TJvgProgress 與 TJvThread。
-JVCL 3.49 與 JCL 2.7 Build5676 可於 JVCL":https://sourceforge.net/projects/jvcl/files/JVCL%203/JVCL%203.49/ 中下載。
+JVCL 3.49 與 JCL 2.7 Build5676 可於 "SourceForge project JVCL":https://sourceforge.net/projects/jvcl/files/JVCL%203/JVCL%203.49/ 中下載。
 
 * JvFilenameEdit
 更方便的檔案路徑輸入框，並且可以使用彈出式對話框來選取檔案。
