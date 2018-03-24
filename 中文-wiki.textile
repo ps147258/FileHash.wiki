@@ -8,12 +8,12 @@
 ![img]https://i.imgur.com/221MOgR.png[/img](FileHash main from)!
 
 FileHash 編譯後的 .exe 載點：
-  未包含函數庫，需要安裝 開發環境 或 執行階段元件庫(Runtime packages) 才可執行：
-    32位元版本(155 KB)： "https://1drv.ms/u/s!AEUDZpCYF5CHhhA":https://1drv.ms/u/s!AEUDZpCYF5CHhhA
-    64位元版本(257 KB)： "https://1drv.ms/u/s!AEUDZpCYF5CHhhE":https://1drv.ms/u/s!AEUDZpCYF5CHhhE
-  包含所有函數庫，可直接在無 開發環境 或 執行階段元件庫(Runtime packages) 下執行：
-    32位元版本(2.76 MB)： "https://1drv.ms/u/s!AEUDZpCYF5CHhhM":https://1drv.ms/u/s!AEUDZpCYF5CHhhM
-    64位元版本(4.22 MB)： "https://1drv.ms/u/s!AEUDZpCYF5CHhhI":https://1drv.ms/u/s!AEUDZpCYF5CHhhI
+* 未包含函數庫，需要安裝 開發環境 或 執行階段元件庫(Runtime packages) 才可執行：
+32位元版本(155 KB)： "https://1drv.ms/u/s!AEUDZpCYF5CHhhA":https://1drv.ms/u/s!AEUDZpCYF5CHhhA
+64位元版本(257 KB)： "https://1drv.ms/u/s!AEUDZpCYF5CHhhE":https://1drv.ms/u/s!AEUDZpCYF5CHhhE
+* 包含所有函數庫，可直接在無 開發環境 或 執行階段元件庫(Runtime packages) 下執行：
+32位元版本(2.76 MB)： "https://1drv.ms/u/s!AEUDZpCYF5CHhhM":https://1drv.ms/u/s!AEUDZpCYF5CHhhM
+64位元版本(4.22 MB)： "https://1drv.ms/u/s!AEUDZpCYF5CHhhI":https://1drv.ms/u/s!AEUDZpCYF5CHhhI
 
 使用的 JVCL 元件為 JvFilenameEdit、TJvgProgress 與 TJvThread。
 JVCL 3.49 與 JCL 2.7 Build5676 可於 "SourceForge project JVCL":https://sourceforge.net/projects/jvcl/files/JVCL%203/JVCL%203.49/ 中下載。
