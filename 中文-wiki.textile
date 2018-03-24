@@ -17,7 +17,6 @@ FileHash 編譯後的 .exe 載點：
 32位元版本(2.76 MB)： "https://1drv.ms/u/s!AEUDZpCYF5CHhhM":https://1drv.ms/u/s!AEUDZpCYF5CHhhM
 64位元版本(4.22 MB)： "https://1drv.ms/u/s!AEUDZpCYF5CHhhI":https://1drv.ms/u/s!AEUDZpCYF5CHhhI
 
-
 使用的 JVCL 元件為 JvFilenameEdit、TJvgProgress 與 TJvThread。
 JVCL 3.49 與 JCL 2.7 Build5676 可於 "SourceForge project JVCL":https://sourceforge.net/projects/jvcl/files/JVCL%203/JVCL%203.49/ 中下載。
 
