@@ -7,8 +7,12 @@ All hash except CRC32 uses the algorithm in Delphi with MD5, SHA1, SHA224, SHA25
 ![img]https://i.imgur.com/221MOgR.png[/img](FileHash main from)!
 
 Download .exe file of the compiled FileHash:
-32bit version: "https://1drv.ms/u/s!AEUDZpCYF5CHhhA":https://1drv.ms/u/s!AEUDZpCYF5CHhhA
-64bit version: "https://1drv.ms/u/s!AEUDZpCYF5CHhhE":https://1drv.ms/u/s!AEUDZpCYF5CHhhE
+* No contain run-time library, need to install the development environment or run-time packages to execute:
+32bit version(155 KB): "https://1drv.ms/u/s!AEUDZpCYF5CHhhA":https://1drv.ms/u/s!AEUDZpCYF5CHhhA
+64bit version(257 KB)： "https://1drv.ms/u/s!AEUDZpCYF5CHhhE":https://1drv.ms/u/s!AEUDZpCYF5CHhhE
+* Already include all libraries, it can be executed directly in the no development environment or run-time packages:
+32bit version(2.76 MB): "https://1drv.ms/u/s!AEUDZpCYF5CHhhM":https://1drv.ms/u/s!AEUDZpCYF5CHhhM
+64bit version(4.22 MB): "https://1drv.ms/u/s!AEUDZpCYF5CHhhI":https://1drv.ms/u/s!AEUDZpCYF5CHhhI
 
 The JVCL components used are JvFilenameEdit, TJvgProgress, and TJvThread.
 Uses JVCL 3.49 and CompleteJCL 2.7 Build 5676 form "SourceForge project JVCL":https://sourceforge.net/projects/jvcl/files/JVCL%203/JVCL%203.49/ .
